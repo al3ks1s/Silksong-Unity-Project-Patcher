@@ -1,0 +1,17 @@
+{
+  "name": "fr.al3ks1s.silksong-unity-project-patcher",
+  "version": "0.1.0",
+  "displayName": "Silksong Project Patcher",
+  "description": "A game wrapper that generates a Unity project from a Hollow Knight: Silksong build that is playable in-editor and can build new assets for mods.",
+  "unity": "6000.0",
+  "unityRelease": "50f1",
+  "licensesUrl": "https://choosealicense.com/licenses/gpl-3.0/",
+  "dependencies": {},
+  "samples": [],
+  "author": {
+    "name": "Al3ks1s",
+    "email": "al3ks1sss@gmail.com",
+    "url": "https://al3ks1s.fr"
+  },
+  "type": "library"
+}
