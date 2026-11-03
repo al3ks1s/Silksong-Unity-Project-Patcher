@@ -4,6 +4,7 @@
     "references": [
         "com.nomnom.unity-project-patcher.Editor",
         "com.nomnom.unity-project-patcher.Runtime",
+        "AddressableReferencer.Editor",
         "UniTask"
     ],
     "includePlatforms": [],
