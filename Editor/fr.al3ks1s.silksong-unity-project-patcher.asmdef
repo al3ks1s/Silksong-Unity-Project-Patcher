@@ -4,8 +4,10 @@
     "references": [
         "com.nomnom.unity-project-patcher.Editor",
         "com.nomnom.unity-project-patcher.Runtime",
+        "UniTask",
         "AddressableReferencer.Editor",
-        "UniTask"
+        "Unity.Addressables",
+        "Unity.Addressables.Editor"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
@@ -14,6 +16,12 @@
     "precompiledReferences": [],
     "autoReferenced": true,
     "defineConstraints": [],
-    "versionDefines": [],
+    "versionDefines": [
+        {
+            "name": "fr.al3ks1s.addressablereferencer",
+            "expression": "1.0.0",
+            "define": "ADDRESSABLES_REFERENCER_AVAILABLE"
+        }
+    ],
     "noEngineReferences": false
 }

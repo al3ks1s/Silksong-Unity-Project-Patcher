@@ -1,5 +1,3 @@
-using AddressableReferencer.Editor.Analyzer;
-using AddressableReferencer.Editor.Settings;
 using Cysharp.Threading.Tasks;
 using Nomnom.UnityProjectPatcher.Editor.Steps;
 using System.IO;
@@ -15,7 +13,6 @@ namespace Silksong.ProjectPatcher.Editor.Steps
         public UniTask<StepResult> Run()
         {
             EditorSettings.spritePackerMode = SpritePackerMode.BuildTimeOnlyAtlas;
-
 
             return UniTask.FromResult(StepResult.Success);
         }
