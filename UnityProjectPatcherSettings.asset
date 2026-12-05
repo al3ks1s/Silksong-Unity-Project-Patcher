@@ -16,101 +16,8 @@ MonoBehaviour:
   _customGameName: 
   _gameVersion: 6000.0.50.f1
   _pipelineType: 0
-  _dllsToCopy:
-  - key: 
-    sourceName: TeamCherry.BuildBot.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: TeamCherry.Cinematics.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: TeamCherry.Localization.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: TeamCherry.NestedFadeGroup.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: TeamCherry.SharedUtils.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: TeamCherry.Splines.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: TeamCherry.TK2D.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: PlayMaker.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: GalaxyCSharp.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: SharpDX.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: SharpDX.DirectInput.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: com.rlabrecque.steamworks.net.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Coffee.SoftMaskForUGUI.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: XGamingRuntime.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: XblPCSandbox.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: zlib.net.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Newtonsoft.Json.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Newtonsoft.Json.UnityConverters.Addressables.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Newtonsoft.Json.UnityConverters.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Newtonsoft.Json.UnityConverters.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Newtonsoft.Json.UnityConverters.Mathematics.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: ConditionalExpression.dll
-    outputPath: 
-    exclude: 0
-  - key: 
-    sourceName: Assembly-CSharp-firstpass.dll
-    outputPath: 
-    exclude: 0
-  _scriptDllFoldersToCopy:
-  - Assembly-CSharp
+  _dllsToCopy: []
+  _scriptDllFoldersToCopy: []
   _ignoredDllPrefixes:
   - System.
   - UnityEngine.
@@ -249,3 +156,5 @@ MonoBehaviour:
   _gitPackages:
   - name: fr.al3ks1s.addressablereferencer
     version: https://github.com/al3ks1s/AddressablesReferencer.git#Addressables-3
+  - name: com.nomnom.unity-project-patcher-bepinex
+    version: https://github.com/Jettcodey/unity-project-patcher-bepinex.git

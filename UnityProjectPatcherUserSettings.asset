@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fbffb8a62fe1450486aff8425ba7dc78, type: 3}
   m_Name: UnityProjectPatcherUserSettings
   m_EditorClassIdentifier: 
-  _gameFolderPath: D:/Programmes/DepotDownloader-windows-x64/depots/1030301/22479045
+  _gameFolderPath: C:/Program Files (x86)/Steam/steamapps/common/Hollow Knight Silksong
   _assetRipperDownloadFolderPath: AssetRipper
   _assetRipperExportFolderPath: AssetRipperOutput

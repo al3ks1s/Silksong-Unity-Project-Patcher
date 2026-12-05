@@ -7,9 +7,12 @@
         "UniTask",
         "AddressableReferencer.Editor",
         "Unity.Addressables",
-        "Unity.Addressables.Editor"
+        "Unity.Addressables.Editor",
+        "Unity.ScriptableBuildPipeline.Editor"
     ],
-    "includePlatforms": [],
+    "includePlatforms": [
+        "Editor"
+    ],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
     "overrideReferences": false,
@@ -21,6 +24,16 @@
             "name": "fr.al3ks1s.addressablereferencer",
             "expression": "1.0.0",
             "define": "ADDRESSABLES_REFERENCER_AVAILABLE"
+        },
+        {
+            "name": "com.unity.scriptablebuildpipeline",
+            "expression": "3.1.1",
+            "define": "SCRIPTABLE_BUILD_PIPELINE_AVAILABLE"
+        },
+        {
+            "name": "com.unity.addressables",
+            "expression": "3.1.0",
+            "define": "ADDRESSABLES_AVAILABLE"
         }
     ],
     "noEngineReferences": false

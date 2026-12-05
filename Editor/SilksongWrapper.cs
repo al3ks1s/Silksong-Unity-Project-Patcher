@@ -17,28 +17,27 @@ namespace Silksong.ProjectPatcher.Editor
             stepPipeline.InsertLast(new GenerateGitIgnoreAndGitAttributes());
             
             stepPipeline.InsertLast(new PackagesInstallerStep()); // restart
-            //stepPipeline.InsertLast(new CacheProjectCatalogueStep());
+            stepPipeline.InsertLast(new CacheProjectCatalogueStep());
 
-            //stepPipeline.InsertLast(new AssetRipperStep());
+            // stepPipeline.InsertLast(new AssetRipperStep());
 
-            //stepPipeline.InsertLast(new CopyGamePluginsStep());
-            //stepPipeline.InsertLast(new CopyExplicitScriptFolderStep());
-            //stepPipeline.InsertLast(new EnableUnsafeCodeStep());
-            //stepPipeline.InsertLast(new CopyProjectSettingsStep(allowUnsafeCode: true)); // Restart          
-            //stepPipeline.InsertLast(new GuidRemapperStep()); // apparently this allows for build update
-            //stepPipeline.InsertLast(new CopyAssetRipperExportToProjectStep());  //restart (throws safe mode error most of the time here)
-            //stepPipeline.InsertLast(new FixProjectFileIdsStep());
+            stepPipeline.InsertLast(new CopyGamePluginsStep());
+            stepPipeline.InsertLast(new CopyExplicitScriptFolderStep());
+            stepPipeline.InsertLast(new EnableUnsafeCodeStep());
+            stepPipeline.InsertLast(new CopyProjectSettingsStep(allowUnsafeCode: true)); // Restart          
+            stepPipeline.InsertLast(new GuidRemapperStep()); // apparently this allows for build update
+            stepPipeline.InsertLast(new CopyAssetRipperExportToProjectStep());  //restart (throws safe mode error most of the time here)
+            stepPipeline.InsertLast(new FixProjectFileIdsStep());
 
-            //stepPipeline.InsertLast(new SetSpecificSettings());
+            stepPipeline.InsertLast(new SetSpecificSettings());
+            stepPipeline.InsertLast(new ImportSilksongShaders());
 
-            //stepPipeline.InsertLast(new ImportSilksongShaders());
+            stepPipeline.InsertLast(new RestartEditorStep());  //restart (who would've thought lol)
 
-
-            //stepPipeline.InsertLast(new RestartEditorStep());  //restart (who would've thought lol)
-
+            stepPipeline.InsertLast(new FixSpriteTextures());
             stepPipeline.InsertLast(new RunAddressablesReferencer());
 
-            //stepPipeline.SetInputSystem(InputSystemType.InputSystem_New);
+            stepPipeline.SetInputSystem(InputSystemType.InputSystem_New);
             //stepPipeline.SetGameViewResolution("16:9");
             stepPipeline.OpenSceneAtEnd("Tut_01");
         }

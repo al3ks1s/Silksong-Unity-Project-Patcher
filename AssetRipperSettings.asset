@@ -161,6 +161,10 @@ MonoBehaviour:
     sourceName: Scripts
     outputPath: Scripts
     exclude: 0
+  - key: Plugins
+    sourceName: Plugins
+    outputPath: Plugins
+    exclude: 0
   _foldersToCopy:
   - Animation_Controllers
   - AnimationClip
@@ -198,7 +202,24 @@ MonoBehaviour:
   - Texture2D
   - Textures
   - VideoClip
-  _filesToExcludeFromCopy: []
+  - Scripts
+  - Plugins
+  _filesToExcludeFromCopy:
+  - Plugins\Unity.Addressables.dll
+  - Plugins\Unity.Burst.dll
+  - Plugins\Unity.Burst.Unsafe.dll
+  - Plugins\Unity.Collections.dll
+  - Plugins\Unity.Collections.LowLevel.ILSupport.dll
+  - Plugins\Unity.InputSystem.dll
+  - Plugins\Unity.InputSystem.ForUI.dll
+  - Plugins\Unity.Mathematics.dll
+  - Plugins\Unity.MemoryProfiler.dll
+  - Plugins\Unity.Profiling.Core.dll
+  - Plugins\Unity.Recorder.Base.dll
+  - Plugins\Unity.Recorder.dll
+  - Plugins\Unity.ResourceManager.dll
+  - Plugins\Unity.ScriptableBuildPipeline.dll
+  - Plugins\Unity.TextMeshPro.dll
   _foldersToExcludeFromRead:
   - Scripts\Unity.Burst
   - Scripts\Unity.Burst.Unsafe
@@ -225,7 +246,7 @@ MonoBehaviour:
       audioExportFormat: 2
       imageExportFormat: 4
       meshExportFormat: 0
-      scriptExportMode: 0
+      scriptExportMode: 1
       scriptLanguageVersion: -1
       shaderExportMode: 0
       spriteExportMode: 0
