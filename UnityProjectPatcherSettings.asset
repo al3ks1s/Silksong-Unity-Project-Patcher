@@ -158,3 +158,5 @@ MonoBehaviour:
     version: https://github.com/al3ks1s/AddressablesReferencer.git#Addressables-3
   - name: com.nomnom.unity-project-patcher-bepinex
     version: https://github.com/Jettcodey/unity-project-patcher-bepinex.git
+  - name: com.nomnom.unity-project-patcher-bepinex
+    version: https://github.com/Jettcodey/unity-project-patcher-bepinex.git

@@ -16,6 +16,21 @@ namespace Silksong.ProjectPatcher.Editor.Steps
 {
     public readonly struct RunAddressablesReferencer : IPatcherStep
     {
+
+    #if ADDRESSABLES_AVAILABLE
+        public static AddressableAssetSettings AddressableSettings
+        {
+            get { return AddressableAssetSettingsDefaultObject.Settings; }
+        }
+    #endif
+    #if ADDRESSABLES_REFERENCER_AVAILABLE
+        public static AddressableReferencerSettings ReferencerSettings
+        {
+            get { return AddressableReferencerDefaultObject.Settings; }
+        }
+    #endif
+
+
         // runs when its this step's turn
         // add async to await operations when needed
         public UniTask<StepResult> Run()
@@ -34,6 +49,8 @@ namespace Silksong.ProjectPatcher.Editor.Steps
                     return UniTask.FromResult(StepResult.Success);
                 }
             }
+
+            ClearExistingReferences();
 
             if (!RunAnalyzer())
                 return UniTask.FromResult(StepResult.Failure);
@@ -103,15 +120,20 @@ namespace Silksong.ProjectPatcher.Editor.Steps
         {
             // Adapt for different platforms
             string StreamingAssetPath = Path.Combine(this.GetUserSettings().GameFolderPath, "Hollow Knight Silksong_Data", "StreamingAssets", "aa");
-            AddressableReferencerDefaultObject.Settings.ExternalStreamingAssetsFolder = StreamingAssetPath;
-            AddressableReferencerDefaultObject.Settings.RelativeAssetsRoot = Path.GetRelativePath("Assets", this.GetSettings().ProjectGameAssetsPath);
-            Debug.Log($"Game Streaming Assets at {AddressableReferencerDefaultObject.Settings.ExternalStreamingAssetsFolder}");
-            Debug.Log($"Editor Game Assets at {AddressableReferencerDefaultObject.Settings.RelativeAssetsRoot}");
+            ReferencerSettings.ExternalStreamingAssetsFolder = StreamingAssetPath;
+            ReferencerSettings.RelativeAssetsRoot = Path.GetRelativePath("Assets", this.GetSettings().ProjectGameAssetsPath);
+            Debug.Log($"Game Streaming Assets at {ReferencerSettings.ExternalStreamingAssetsFolder}");
+            Debug.Log($"Editor Game Assets at {ReferencerSettings.RelativeAssetsRoot}");
         }
 
         private bool IsReferencerAvailable()
         {
             return AddressableReferencerDefaultObject.SettingsExists;
+        }
+
+        private void ClearExistingReferences()
+        {
+            ReferencerSettings.ClearAddressableGroups();
         }
     #endif
 

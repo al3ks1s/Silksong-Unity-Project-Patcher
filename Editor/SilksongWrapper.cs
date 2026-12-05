@@ -19,7 +19,7 @@ namespace Silksong.ProjectPatcher.Editor
             stepPipeline.InsertLast(new PackagesInstallerStep()); // restart
             stepPipeline.InsertLast(new CacheProjectCatalogueStep());
 
-            // stepPipeline.InsertLast(new AssetRipperStep());
+            stepPipeline.InsertLast(new AssetRipperStep());
 
             stepPipeline.InsertLast(new CopyGamePluginsStep());
             stepPipeline.InsertLast(new CopyExplicitScriptFolderStep());
