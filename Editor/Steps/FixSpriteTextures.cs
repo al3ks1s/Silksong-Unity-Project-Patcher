@@ -20,6 +20,21 @@ namespace Silksong.ProjectPatcher.Editor.Steps
     public readonly struct FixSpriteTextures : IPatcherStep
     {
 
+        [MenuItem("Tools/Silksong Patcher/Fix Sprite Textures")]
+        public static void FixTextures()
+        {
+            try
+            {
+                var step = new FixSpriteTextures();
+                step.Run().Forget();
+            }
+            catch (Exception e)
+            {
+                Debug.LogException(e);
+                EditorUtility.ClearProgressBar();
+            }
+        }
+
         // runs when its this step's turn
         // add async to await operations when needed
         public UniTask<StepResult> Run()
@@ -96,7 +111,9 @@ namespace Silksong.ProjectPatcher.Editor.Steps
                         sceneTasks.Add(textureRefererKVP.Key);
                         continue;
                     }
+                    
                     progressTracker.UpdateTask(textureRefererKVP.Key);
+                    
                     ReplaceSerializedReference(textureRefererKVP.Key, textureRefererKVP.Value);
                 }
             }

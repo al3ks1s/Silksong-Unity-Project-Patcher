@@ -236,8 +236,8 @@ MonoBehaviour:
       scriptContentLevel: 2
       streamingAssetsMode: 1
       bundledAssetsExportMode: 2
-      targetVersion: 6000.0.50f1
-      defaultVersion: 6000.0.50f1
+      defaultVersion: 6000.0.61f1
+      targetVersion: 6000.0.61f1
     Processing:
       enablePrefabOutlining: 0
       enableStaticMeshSeparation: 0

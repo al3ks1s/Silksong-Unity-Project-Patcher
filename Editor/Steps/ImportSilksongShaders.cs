@@ -5,6 +5,7 @@ using System;
 using System.Collections;
 using System.IO;
 using System.IO.Compression;
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.Networking;
 
@@ -12,6 +13,21 @@ namespace Silksong.ProjectPatcher.Editor.Steps
 {
     public readonly struct ImportSilksongShaders : IPatcherStep
     {
+
+        [MenuItem("Tools/Silksong Patcher/Import Silksong Shaders")]
+        public static void FixTextures()
+        {
+            try
+            {
+                var step = new ImportSilksongShaders();
+                step.Run().Forget();
+            }
+            catch (Exception e)
+            {
+                Debug.LogException(e);
+                EditorUtility.ClearProgressBar();
+            }
+        }
 
         // Shaders from https://github.com/GamingInfinite/HKSSWindowsShaderFiles
 

@@ -34,8 +34,12 @@ namespace Silksong.ProjectPatcher.Editor
 
             stepPipeline.InsertLast(new RestartEditorStep());  //restart (who would've thought lol)
 
+            stepPipeline.InsertLast(new DeleteExistingSpriteAtlases());
             stepPipeline.InsertLast(new FixSpriteTextures());
             stepPipeline.InsertLast(new RunAddressablesReferencer());
+
+            //stepPipeline.InsertLast(new InstallCommunityLibs());
+            //stepPipeline.InsertLast(new InstallWorldWeaver());
 
             stepPipeline.SetInputSystem(InputSystemType.InputSystem_New);
             //stepPipeline.SetGameViewResolution("16:9");
